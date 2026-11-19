@@ -1,0 +1,8 @@
+.venv/
+**/__pycache__/
+*.py[cod]
+phishguard/phishguard.db
+phishguard/model.joblib
+.env
+.env.*
+!.env.example
